@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jyun-Ming Liao — Imaging Systems Engineer</title>
+  <meta name="description" content="Portfolio of Jyun-Ming Liao, a senior imaging engineer building robot control, computer vision, and camera validation systems.">
+  <meta name="theme-color" content="#111821">
+  <meta property="og:title" content="Jyun-Ming Liao — Imaging Systems Engineer">
+  <meta property="og:description" content="Robot control, computer vision, and camera-system evaluation.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jimmy-eng.github.io/">
+  <meta property="og:image" content="https://jimmy-eng.github.io/portrait.jpg">
+  <link rel="canonical" href="https://jimmy-eng.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=20261219a">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        document.documentElement.setAttribute('data-theme', saved === 'light' ? 'light' : 'dark');
+      } catch (error) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    }());
+  </script>
+  <script src="script.js?v=20260722a" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="nav-shell">
+      <div class="nav-identity">
+        <a class="wordmark" href="#top" aria-label="Jyun-Ming Liao, home">
+          <span class="wordmark-mark" aria-hidden="true"></span>
+          <span>JML<span class="wordmark-dot">.</span></span>
+        </a>
+        <div class="nav-social" aria-label="Social profiles">
+          <a href="https://www.linkedin.com/in/%E4%BF%8A%E9%8A%98-%E5%BB%96-2400b7224/" target="_blank" rel="noreferrer" aria-label="LinkedIn profile">
+            <svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 8.25H3.25V21H6.5V8.25ZM4.88 3A1.88 1.88 0 1 0 4.88 6.75 1.88 1.88 0 0 0 4.88 3ZM21 13.7c0-3.84-2.05-5.62-4.78-5.62-2.2 0-3.19 1.21-3.74 2.06V8.25H9.23V21h3.25v-6.31c0-1.66.31-3.27 2.37-3.27 2.02 0 2.05 1.9 2.05 3.38V21H21v-7.3Z"/></svg>
+            <span>LinkedIn</span>
+          </a>
+          <a href="https://github.com/Jimmy-eng" target="_blank" rel="noreferrer" aria-label="GitHub profile">
+            <svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.87c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.58 9.58 0 0 1 12 6.82a9.5 9.5 0 0 1 2.5.34c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.86v2.76c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" clip-rule="evenodd"/></svg>
+            <span>GitHub</span>
+          </a>
+          <a href="https://www.youtube.com/@jimmyliao5686" target="_blank" rel="noreferrer" aria-label="YouTube channel">
+            <svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8ZM9.6 15.6V8.4L15.8 12l-6.2 3.6Z"/></svg>
+            <span>YouTube</span>
+          </a>
+        </div>
+      </div>
+      <div class="nav-actions">
+        <nav id="site-nav" class="site-nav" aria-label="Primary navigation" data-nav>
+          <a href="#about">About</a>
+          <a href="#expertise">Research</a>
+          <a href="#experience">Experience</a>
+          <a href="#work">Publications</a>
+          <a href="#contact">Contact</a>
+          <button class="nav-print" type="button" data-print>CV</button>
+        </nav>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to light mode" title="Switch to light mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M21 14.5A8.5 8.5 0 0 1 9.5 3a7 7 0 1 0 11.5 11.5Z"></path>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+          </svg>
+        </button>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-button>
+          <span class="sr-only">Toggle navigation</span>
+          <span aria-hidden="true"></span><span aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Image quality · Robot control · Computer vision</p>
+          <h1 id="hero-title">Jyun-Ming Liao</h1>
+          <p class="academic-title">Senior Camera Image Quality &amp; Test Automation Engineer at MediaTek</p>
+          <p class="hero-intro">I am an imaging engineer and researcher working at the intersection of robot control, computer vision, machine learning, and camera-system evaluation. My work focuses on translating imaging research into measurable improvements on production hardware.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">View selected work</a>
+            <a class="button button-secondary" href="mailto:r07522818@ntu.edu.tw">Get in touch</a>
+          </div>
+        </div>
+        <div class="portrait-wrap">
+          <figure class="portrait-frame">
+            <img
+              src="portrait.jpg"
+              alt="Portrait of Jyun-Ming Liao"
+              width="1086"
+              height="1448"
+              decoding="async"
+              fetchpriority="high"
+            >
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="shell split-heading">
+        <div>
+          <p class="section-index">ABOUT</p>
+          <h2 id="about-title">Research-minded engineering for real camera systems.</h2>
+        </div>
+        <div class="prose">
+          <p>At MediaTek, I architect camera image-quality evaluation and automation systems spanning ISP pipelines, optics, sensor behavior, and large-scale performance validation.</p>
+          <p>My work moves between mathematical models and real hardware: defining perceptual metrics, optimizing computer-vision algorithms, and building the test infrastructure needed to ship reliable imaging experiences on flagship smartphones.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="expertise" aria-labelledby="expertise-title">
+      <div class="shell">
+        <p class="section-index">RESEARCH INTERESTS</p>
+        <div class="section-heading-row">
+          <h2 id="expertise-title">Research interests</h2>
+          <p>From image formation to perceptual evaluation.</p>
+        </div>
+        <div class="expertise-grid">
+          <article class="expertise-card">
+            <span class="card-number">A</span>
+            <h3>Imaging systems</h3>
+            <p>3A systems, HDR, EIS, sensor integration, image-quality assessment, and psychovisual metric design.</p>
+            <ul class="tag-list"><li>ISP</li><li>AE / AWB / AF</li><li>HDR</li><li>EIS</li></ul>
+          </article>
+          <article class="expertise-card">
+            <span class="card-number">B</span>
+            <h3>Computer vision &amp; ML</h3>
+            <p>Optical flow, object detection and tracking, image processing, model deployment, and data-driven optimization.</p>
+            <ul class="tag-list"><li>PyTorch</li><li>OpenCV</li><li>Optical Flow</li><li>YOLO</li><li>XGBoost</li><li>DNN</li></ul>
+          </article>
+          <article class="expertise-card">
+            <span class="card-number">C</span>
+            <h3>Systems &amp; automation</h3>
+            <p>Python/C++/C# evaluation infrastructure, hardware-software co-design, real-time measurement, and reproducible validation.</p>
+            <ul class="tag-list"><li>Python</li><li>C++</li><li>C#</li><li>Kubernetes</li><li>AI Agents</li><li>Hardware Co-Design</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="shell">
+        <p class="section-index">EXPERIENCE</p>
+        <div class="section-heading-row">
+          <h2 id="experience-title">Academic depth, production responsibility.</h2>
+          <p>MediaTek · Camera Systems Team</p>
+        </div>
+        <article class="role">
+          <div class="role-meta">
+            <p class="role-date">SEP 2020 — PRESENT</p>
+            <h3>Senior Engineer,<br>Camera Image Quality</h3>
+            <p>MediaTek Inc.</p>
+          </div>
+          <div class="role-work">
+            <div class="workstream">
+              <span>01</span>
+              <div><h4>Evaluation infrastructure</h4><p>Designed objective image-quality systems processing thousands of captures daily, cutting assessment turnaround by 75% (4 days to 1 day), reducing evaluation error by 84% (50% to 8%), and achieving an 8× tool speedup. Containerized metric Web APIs on Kubernetes and orchestrated parallel AI coding agents for rapid tooling iteration.</p></div>
+            </div>
+            <div class="workstream">
+              <span>02</span>
+              <div><h4>Computer vision &amp; EIS</h4><p>Served as Video EIS Feature &amp; KPI Owner across 7 SoC generations, implementing optical-flow, detection, tracking, and Bayesian optimization workflows for motion analysis. Supported flagship programs including OnePlus Nord2, VIVO X90 / X100 Pro, and VIVO X300 Pro (DXOMARK stabilization gains from 96 to 112; VIVO X300 Pro Stabilization 123). Also developed Capture motion-blur validation systems and AE &amp; AWB real-scene field-test evaluation tools.</p></div>
+            </div>
+            <div class="workstream">
+              <span>03</span>
+              <div><h4>Hardware-software co-design</h4><p>Built automated AF, ISP, HDR, and EIS test systems, including a custom in-house DxO-style universal timing analyzer that replaced NT$200K commercial equipment with an ultra-low-cost measurement platform.</p></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="work" aria-labelledby="work-title">
+      <div class="shell">
+        <p class="section-index section-index-dark">PUBLICATIONS &amp; SELECTED WORK</p>
+        <div class="section-heading-row dark-heading">
+          <h2 id="work-title">Publications and selected work</h2>
+          <p>Peer-reviewed research and engineering projects</p>
+        </div>
+        <div class="work-grid">
+          <article class="project-card project-featured">
+            <div class="project-meta"><span>PUBLICATION · 2025</span><span>ML + ROBOTICS</span></div>
+            <h3>Physics-data hybrid dynamic model for sensorless manipulation</h3>
+            <p>Published in <em>International Journal of Advanced Robotics Systems</em> (2025). Developed a hybrid model replacing expensive force-torque sensing by integrating robot dynamics, kinematics, and learned residual behavior—validated on a TM5-700 industrial manipulator, eliminating NT$100K+ sensor hardware cost.</p>
+            <div class="paper-links">
+              <a href="https://arxiv.org/abs/2405.04503" target="_blank" rel="noreferrer">Read on arXiv <span aria-hidden="true">↗</span></a>
+              <a href="https://journals.sagepub.com/doi/full/10.1177/17298806241306812" target="_blank" rel="noreferrer">View full paper <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-meta"><span>CAPSTONE</span><span>CV + CONTROL</span></div>
+            <h3>Intelligent delta robot</h3>
+            <p>Designed forward and inverse kinematics and integrated pressure sensing with OpenCV-based inspection for an end-to-end robotic egg-defect detection prototype.</p>
+            <span class="project-outcome">3-DOF parallel kinematics</span>
+          </article>
+          <article class="project-card">
+            <div class="project-meta"><span>TECHNICAL CHANNEL</span><span>YOUTUBE</span></div>
+            <h3>Paper Explainer &amp; Imaging Systems Channel (@jimmyliao5686)</h3>
+            <p>Deep-dive video walkthroughs covering computational photography, RAW-to-RGB / ISP pipelines, low-light deblurring, and AI agent research papers.</p>
+            <div class="paper-links">
+              <a href="https://www.youtube.com/@jimmyliao5686" target="_blank" rel="noreferrer">Visit channel <span aria-hidden="true">↗</span></a>
+              <a href="https://www.youtube.com/playlist?list=PLATB0NHbGa-M" target="_blank" rel="noreferrer">Paper reading playlist <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="education-title">
+      <div class="shell">
+        <p class="section-index">EDUCATION</p>
+        <h2 id="education-title" class="compact-title">A foundation across control and electrical engineering.</h2>
+        <div class="education-list">
+          <article><p>2018 — 2020</p><div><h3>M.S. Mechanical Engineering</h3><span>National Taiwan University · System Control Group</span></div></article>
+          <article><p>2014 — 2018</p><div><h3>B.S. Electrical Engineering</h3><span>National Taiwan Normal University</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="shell contact-inner">
+        <p class="section-index section-index-dark">CONTACT</p>
+        <h2 id="contact-title">Research, imaging systems, and collaboration.</h2>
+        <p>Open to conversations about robot control, camera systems, computer vision, and senior engineering opportunities.</p>
+        <a class="button button-light" href="mailto:r07522818@ntu.edu.tw">r07522818@ntu.edu.tw</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p class="footer-copy">| © <span data-year></span> Jyun-Ming Liao All Rights Reserved |</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
